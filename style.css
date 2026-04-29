@@ -50,6 +50,10 @@ body {
     transition: opacity 0.5s ease-out, transform 0.5s ease-out;
 }
 
+.step-end {
+    padding: 0rem 1rem;
+}
+
 .step.active {
     display: flex;
     opacity: 1;
@@ -198,6 +202,9 @@ body {
     transform: translateY(50px);
     transition: opacity 0.5s 0.5s ease, transform 0.5s 0.5s ease;
     max-width: 90vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .letter-container.show {
